@@ -1,1 +1,5 @@
-Placeholder
+Grabbing your NuGet API Key is easy.  It's on the bottom of your [account page on NuGet](https://www.nuget.org/account). 
+
+[[images/nugt-api-key.png]]
+
+[[Prev | Create a gitHub Auth Token]] | [[Next | Encrypting Data in AppVeyor]]
