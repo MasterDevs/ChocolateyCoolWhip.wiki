@@ -1,5 +1,5 @@
-* [[Introducing CoolWhip|Home]]
-* [[Installing CoolWhip]]
+* [[Introducing ChocolateyCoolWhip|Home]]
+* [[Installing ChocolateyCoolWhip]]
 	* [[Create an AppVeyor Build]]
 	* [[Installing the NuGet Package]]
 		* [[nuspec]]
@@ -8,4 +8,4 @@
 		* [[Create NuGet API_KEY]]
 		* [[Encrypting Data in AppVeyor]]
 	* [[Finishing up the install]]
-* [[Creating a Release with CoolWhip]]
+* [[Creating a Release with ChocolateyCoolWhip]]
