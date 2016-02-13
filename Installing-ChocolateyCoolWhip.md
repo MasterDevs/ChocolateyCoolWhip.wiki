@@ -1,5 +1,4 @@
-To illustrate how to use ChocolateyCoolWhip I've created a very simple project on GitHub creatively named [CoolWhip.Test](https://github.com/MasterDevs/CoolWhip.Test).  It consists of a single project with a single class.  
+To illustrate how to use ChocolateyCoolWhip we can look at a small project I've created a that uses it.  [LogStitcher](https://github.com/MasterDevs/LogStitcher) will combine multiple logfiles into a single file, interweaving lines so that they are in chronological order.
 
-[[images/cool-whip-test-sln.png]]
 
 [[Prev | Home]] | [[Next | Create an AppVeyor Build]]
