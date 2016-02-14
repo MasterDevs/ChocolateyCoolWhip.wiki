@@ -5,10 +5,11 @@ Installing the ChocolateyCoolWhip NuGet package will add several files related t
 * package.nuspec
 
 # Quick Start
-After installing the ChocolateyCoolWhip NuGet package, you shouldn't need to change any of these files.  But you may want to edit some values to match your project's needs.  The most likely edits you'd want to make are:
+After installing the ChocolateyCoolWhip NuGet package, the only edit you need to make is to add a summary and description of your project to the *package.nuspec* file.  Other than that you shouldn't need to change any of these files, but you may want to edit some values to match your project's needs.  The most likely edits you'd want to make are:
 
-1. Change the value of the `__PACKAGE_NAME__` token in the *tokens.json* file 
+2. Add a summary and a description of your package in the *package.nuspec* file
 2. Change or delete any of the URLs in the *package.nuspec* file 
+2. Change the value of the `__PACKAGE_NAME__` token in the *tokens.json* file 
 
 
 # PrePackaging
@@ -74,6 +75,9 @@ The *package.nuspec* is similar to NuGet's nuspec file.  It defines the metadata
 Note that many of the *Url fields in the nuspec file are optional and can be left blank.  We point them to logical GitHub defaults such as the issues page for the project.  They can be changed or removed entirely to reflect your project.
 
 The **version** field is set to a low value of 0.0.1.  This value is not used and is overwritten by the build version passed in from AppVeyor at compile time.  
+
+## What Should I Do?
+The first thing you'll want to do is to update the `summary`, `description` and `tags` fields with relevant information about your project.  This way when people find it on [Chocolate.org](http://chocolatey.org), they'll know what it does and why they want to download it.
 
 # Testing Your Changes
 
