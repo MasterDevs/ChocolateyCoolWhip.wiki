@@ -1,4 +1,4 @@
-ChocolateyCoolWhip is a NuGet package aimed at making and deploying windows programs through the [Chocolatey package manager](https://chocolatey.org/) easier.  It was inspired by Chocolatey (duh) and [CoolWhip](https://github.com/MasterDevs/CoolWhip)(another MasterDevs project).  
+ChocolateyCoolWhip is a NuGet package aimed at making and deploying windows programs through the [Chocolatey package manager](https://chocolatey.org/) easier.  It was inspired by Chocolatey (duh) and [CoolWhip](https://github.com/MasterDevs/CoolWhip) (another MasterDevs project).  
 
 # What Is Chocolatey?
 Before ChocolateyCoolWhip can make any sense, you should understand Chocolatey.  It is a package manager for Windows.  Similar to app-get for Linux or [Homebrew](http://brew.sh/) for Macs.  
