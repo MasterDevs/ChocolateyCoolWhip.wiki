@@ -1,14 +1,17 @@
-To illustrate how to use ChocolateyCoolWhip we can look at a small project I've created a that uses it.  [LogStitcher](https://github.com/MasterDevs/LogStitcher) will combine multiple log files into a single file, interweaving lines so that they are in chronological order.
+To illustrate how to use ChocolateyCoolWhip we can look at a small project I've created that uses it.  [LogStitcher](https://github.com/MasterDevs/LogStitcher) will combine multiple log files into a single file, interweaving lines so that they are in chronological order.
 
-# Installing ChocolateyCoolWhip
+# Quick Start
 
 The basic steps to installing ChocolateyCoolWhip are
 
-1. Create an AppVeyor build for my project
-2. Install the nuget package
-	2. Double check the nuspec
-	3. Edit the AppVeyor.yml
-		2. Update your Chocolatey auth token
-		2. Update your GitHub auth token
+1. Create an AppVeyor build for your project
+2. Install the NuGet package `> Install-Package ChocolateyCoolWhip`
+2. Update the following fields in the nuspec
+	1. Summary
+	2. Description
+	3. Tags 
+3. Update auth tokens in the AppVeyor.yml
+	2. Chocolatey auth token
+	2. GitHub auth token
 
 [[Prev | Home]] | [[Next | Create an AppVeyor Build]]
