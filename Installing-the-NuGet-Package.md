@@ -23,8 +23,8 @@ The *package.nuspec* is similar to NuGet's nuspec file.  It defines the metadata
 
 These files are run by Chocolatey when it installs and uninstalls your application.  *ChocolateyInstall.ps1* points to the GitHub release for your project so Chocolatey knows where to download the binaries.
 
-
 [[More | Chocolatey-Installation-Scripts]]
+
 # Debugging Scripts
 
 * pack.bat
