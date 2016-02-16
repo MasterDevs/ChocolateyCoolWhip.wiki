@@ -14,6 +14,8 @@ These files are used during the build to prepare and package the Chocolatey pack
 
 The *package.nuspec* is similar to NuGet's nuspec file.  It defines the metadata for the package, including the package name, release notes, and copyright information.
 
+[[More | Chocolatey-Package-Files]]
+
 # Chocolatey Installation Scripts
 
 * ToolsTemplates\chocolateyInstall.ps1
@@ -21,6 +23,8 @@ The *package.nuspec* is similar to NuGet's nuspec file.  It defines the metadata
 
 These files are run by Chocolatey when it installs and uninstalls your application.  *ChocolateyInstall.ps1* points to the GitHub release for your project so Chocolatey knows where to download the binaries.
 
+
+[[More | Chocolatey-Installation-Scripts]]
 # Debugging Scripts
 
 * pack.bat
@@ -29,4 +33,6 @@ These files are run by Chocolatey when it installs and uninstalls your applicati
 
 Ideally you'll never have to think about these files.  They are here to locally build and test your Chocolatey package.  First you'd call *pack.bat* to create a local package.  *Install.bat* will then install that package locally.  Once you're done with your test you can use *uninstall.bat* to remove your package.
 
-[[Prev | Create an AppVeyor Build]] | [[Next | Chocolatey Package Files]]
+[[More | Debugging-Scripts]]
+
+[[Prev | Create an AppVeyor Build]] | [[Up | Installing-ChocolateyCoolWhip]] | [[Next | Chocolatey Package Files]]

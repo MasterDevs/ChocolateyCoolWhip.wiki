@@ -84,4 +84,4 @@ The first thing you'll want to do is to update the `summary`, `description` and 
 To easily test your changes you can run the *[[pack.bat | Debugging Scripts]]* script.  
 
 
-[[Prev | Installing the NuGet Package]] | [[Next | Chocolatey Installation Scripts]]
+[[Prev | Chocolatey-Package-Files]] | [[Up | Installing-the-NuGet-Package]] | [[Next | Chocolatey Installation Scripts]]
