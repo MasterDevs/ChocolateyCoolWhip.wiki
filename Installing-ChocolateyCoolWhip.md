@@ -14,4 +14,4 @@ The basic steps to installing ChocolateyCoolWhip are
 	2. [GitHub auth token](Create a GitHub Auth Token)
 	2. [Chocolatey auth token](Create Chocolatey API_KEY)
 
-[[Prev | Home]] | [[Next | Create an AppVeyor Build]]
+[[Prev | Home]] | [[Up | Installing-ChocolateyCoolWhip]] | [[Next | Create an AppVeyor Build]]
