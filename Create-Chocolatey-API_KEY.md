@@ -1,4 +1,8 @@
-Grabbing your Chocolatey API Key is easy.  It's on the bottom of your [account page on NuGet](https://www.chocolatey.org/account). 
+Grabbing your Chocolatey API Key is easy.  Click on the giant button on the bottom of your [account page on Chocolatey](https://www.chocolatey.org/account).
+
+[[/images/show-chocolatey-api-key.png]]
+
+Now your api key will be visible:
 
 [[/images/chocolatey-api-key.png]]
 
