@@ -2,7 +2,7 @@ Since we're going to use ChocolateyCoolWhip to create an AppVeyor build configur
 
 Next I'll [add a new project](https://ci.appveyor.com/projects/new) and select my LogStitcher repo and press **Add**.
  
-[[images/appveyor-add-project.png]]
+![](images/appveyor-add-project.png)
 
 Now I have a [CI build setup for my project](https://ci.appveyor.com/project/jquintus/logstitcher).  A build will be kicked off whenever I commit to the project.
 
