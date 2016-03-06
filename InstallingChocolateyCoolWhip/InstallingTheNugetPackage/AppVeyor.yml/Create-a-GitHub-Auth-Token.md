@@ -8,4 +8,4 @@ GitHub has some [easy instructions](https://help.github.com/articles/creating-an
 5.	Make sure you copy the new token (it's the value in the green box).  This will be the only time you'll be able to see it.  If you lose it you can always regenerate it by clicking "edit"
 [[/images/github-copy-auth-token.png]]
 
-[[Prev | AppVeyor.yml]] | [[Up | AppVeyor.yml]] | [[Next | Create NuGet API_KEY]]
+[[Prev | AppVeyor.yml]] | [[Up | AppVeyor.yml]] | [[Next | Create Chocolatey API_KEY]]
