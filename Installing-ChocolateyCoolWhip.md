@@ -4,9 +4,9 @@ To illustrate how to use ChocolateyCoolWhip we can look at a small project I've 
 
 The basic steps to installing ChocolateyCoolWhip are
 
-1. Create an AppVeyor build for your project
-2. Install the NuGet package `> Install-Package ChocolateyCoolWhip`
-2. Update the following fields in the nuspec
+1. [Create an AppVeyor build for your project](Create-an-AppVeyor-Build)
+2. [Install the NuGet package `> Install-Package ChocolateyCoolWhip`](Installing-the-NuGet-Package)
+2. [Update the following fields in the nuspec](Chocolatey-Package-Files)
 	1. Summary
 	2. Description
 	3. Tags 
