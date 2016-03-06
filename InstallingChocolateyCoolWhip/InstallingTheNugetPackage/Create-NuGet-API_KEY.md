@@ -2,4 +2,4 @@ Grabbing your NuGet API Key is easy.  It's on the bottom of your [account page o
 
 [[images/nugt-api-key.png]]
 
-[[Prev | Create a gitHub Auth Token]] | [[Next | Encrypting Data in AppVeyor]]
+[[Prev | Create a gitHub Auth Token]] | [[Up | Installing the NuGet Package]] | [[Next | Encrypting Data in AppVeyor]]
