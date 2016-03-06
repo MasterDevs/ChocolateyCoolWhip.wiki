@@ -3,6 +3,6 @@ AppVeyor provides a simple way to encrypt data.  Just go to the [encrypt page](h
  
 The value in the "Encrypted value" box is what you'll want to paste into the place holder in the generated AppVeyor file.
 
-[[images/appveyor-encrypt.png]]
+[[/images/appveyor-encrypt.png]]
 
 [[Prev | Create NuGet API_KEY]] | [[Up | AppVeyor.yml] | [[Next | Finishing up the install]]
