@@ -5,4 +5,4 @@ The value in the "Encrypted value" box is what you'll want to paste into the pla
 
 [[/images/appveyor-encrypt.png]]
 
-[[Prev | Create NuGet API_KEY]] | [[Up | AppVeyor.yml]] | [[Next | Finishing up the install]]
+[[Prev | Create Chocolatey API_KEY]] | [[Up | AppVeyor.yml]] | [[Next | Finishing up the install]]
