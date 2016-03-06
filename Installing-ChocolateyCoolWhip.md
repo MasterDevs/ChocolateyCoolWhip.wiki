@@ -10,7 +10,7 @@ The basic steps to installing ChocolateyCoolWhip are
 	1. Summary
 	2. Description
 	3. Tags 
-3. Update auth tokens in the AppVeyor.yml
+3. [Update auth tokens in the AppVeyor.yml](AppVeyor.yml)
 	2. Chocolatey auth token
 	2. GitHub auth token
 
