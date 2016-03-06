@@ -7,7 +7,7 @@
 		* [[Debugging Scripts]]
 		* [[AppVeyor.yml]]
 			* [[Create a GitHub Auth Token]]
-			* [[Create NuGet API_KEY]]
+			* [[Create Chocolatey API_KEY]]
 			* [[Encrypting Data in AppVeyor]]
 	* [[Finishing up the install]]
 * [[Creating a Release with ChocolateyCoolWhip]]
