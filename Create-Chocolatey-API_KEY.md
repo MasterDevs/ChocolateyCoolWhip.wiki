@@ -1,4 +1,4 @@
-Grabbing your NuGet API Key is easy.  It's on the bottom of your [account page on NuGet](https://www.nuget.org/account). 
+Grabbing your Chocolatey API Key is easy.  It's on the bottom of your [account page on NuGet](https://www.chocolatey.org/account). 
 
 [[/images/nugt-api-key.png]]
 
