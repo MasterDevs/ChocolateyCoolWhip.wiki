@@ -23,4 +23,4 @@ There are two values that are marked for replacement:  the GitHub `auth_token` a
 **An important note:**  do not paste in the actual tokens here.  Remember, this file will be checked into source control.  You need to encrypt the value in AppVeyor's website and paste the **encrypted** value here.  
 
 
-[[Prev | nuspec]] | [[Next | Create a gitHub Auth Token]]
+[[Prev | Debugging Scripts]] || [[Up | Installing the NuGet Package]]  [[Next | Create a gitHub Auth Token]]
